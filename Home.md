@@ -1,7 +1,6 @@
 ## Risk Assessments
 | # | Risk Type | Risk |Severity (1-3) | Probability (1-3) | Response / Prevention program |
 |---|-----------|------|----------------|--------------------|------------------------------|
-
 | 1 | Security| Data Breach| 3 | 1|Utilizing Firebase as our database solution ensures secure and reliable storage of user data.|
 | 2 | Fraudulent Listings | False Hall Listings | 3 | 2 | Implement a report button feature for users to flag suspicious listings, conduct manual or automated checks to verify the legitimacy of posted halls|
 | 3 | Manegment| Time Management Challenges | 3 | 1 | setting realistic timelines, breaking down tasks into manageable chunks, and prioritizing critical features and make them first|
